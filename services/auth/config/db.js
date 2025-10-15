@@ -1,0 +1,12 @@
+const mongoose = require("mongoose");
+
+async function connectDB(uri) {
+  if (!uri) throw new Error("MONGO_URI is required");
+  await mongoose.connect(uri, {
+    useNewUrlParser: true,
+    useUnifiedTopology: true,
+  });
+  console.log("Auth DB connected");
+}
+
+module.exports = { connectDB };

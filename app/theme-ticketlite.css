@@ -1,0 +1,62 @@
+/* TicketLite scoped theme: high-contrast neutrals, blue primary, warm accent, soft radius */
+.ticketlite {
+  /* Neutrals */
+  --background: oklch(0.98 0 0);
+  --foreground: oklch(0.22 0 0);
+
+  /* Surfaces */
+  --card: oklch(0.99 0 0);
+  --card-foreground: var(--foreground);
+  --popover: var(--card);
+  --popover-foreground: var(--foreground);
+
+  /* Brand and accent (max 5 colors total incl. neutrals) */
+  --primary: oklch(0.62 0.17 240); /* friendly blue */
+  --primary-foreground: oklch(0.98 0 0);
+  --accent: oklch(0.78 0.16 70); /* warm amber accent */
+  --accent-foreground: oklch(0.22 0 0);
+
+  /* Support */
+  --secondary: oklch(0.96 0 0);
+  --secondary-foreground: oklch(0.32 0 0);
+  --muted: oklch(0.96 0 0);
+  --muted-foreground: oklch(0.47 0 0);
+  --destructive: oklch(0.62 0.24 27); /* accessible red if ever needed */
+  --destructive-foreground: oklch(0.98 0 0);
+
+  /* UI tokens */
+  --border: oklch(0.9 0 0);
+  --input: var(--border);
+  --ring: var(--primary);
+
+  /* Shape */
+  --radius: 0.75rem;
+}
+
+/* Dark mode counterpart */
+.dark .ticketlite {
+  --background: oklch(0.16 0 0);
+  --foreground: oklch(0.98 0 0);
+
+  --card: oklch(0.18 0 0);
+  --card-foreground: var(--foreground);
+  --popover: var(--card);
+  --popover-foreground: var(--foreground);
+
+  --primary: oklch(0.75 0.13 240);
+  --primary-foreground: oklch(0.16 0 0);
+  --accent: oklch(0.72 0.16 70);
+  --accent-foreground: oklch(0.16 0 0);
+
+  --secondary: oklch(0.22 0 0);
+  --secondary-foreground: oklch(0.98 0 0);
+  --muted: oklch(0.22 0 0);
+  --muted-foreground: oklch(0.72 0 0);
+
+  --destructive: oklch(0.54 0.2 27);
+  --destructive-foreground: oklch(0.98 0 0);
+
+  --border: oklch(0.28 0 0);
+  --input: var(--border);
+  --ring: var(--primary);
+}
